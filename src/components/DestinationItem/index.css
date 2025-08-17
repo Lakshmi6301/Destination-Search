@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.destination-item {
+  width: 150px;
+  text-align: center;
+}
+
+.destination-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.destination-name {
+  color: #252627;
+  font-family: 'Roboto';
+  font-size: 14px;
+}
